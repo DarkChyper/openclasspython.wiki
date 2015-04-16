@@ -1,4 +1,4 @@
 ===== Welcome to the openclasspython wiki! =====
 
 ***
-Liste des E-book [page](ListeEBook)
+Liste des E-book [page|ListeEBook]
